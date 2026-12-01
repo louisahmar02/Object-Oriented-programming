@@ -12,3 +12,22 @@ int main(){
     }
     return 0; 
 }
+// without overriding print function
+// ---------------------------------------------------------------------------------------------------------------------------------------------
+// PS C:\Users\bsit25f.0002\Desktop\OOP LAB\sessional\p3> ./a                                                                                   
+// Certified F. Programmer Certified F. Programmer Certified F. Programmer                              <---output
+// PS C:\Users\bsit25f.0002\Desktop\OOP LAB\sessional\p3> 
+
+// after polymorphism
+
+// PS C:\Users\bsit25f.0002\Desktop\OOP LAB\sessional\p3> g++ p3.cpp TitledName.cpp Name.cpp array.cpp
+// PS C:\Users\bsit25f.0002\Desktop\OOP LAB\sessional\p3> ./a                                         
+// Certified F. Programmer 
+// Certified F. Programmer 
+// Certified F. Programmer 
+// PS C:\Users\bsit25f.0002\Desktop\OOP LAB\sessional\p3> g++ p3.cpp TitledName.cpp Name.cpp array.cpp
+// PS C:\Users\bsit25f.0002\Desktop\OOP LAB\sessional\p3> ./a                                         
+// Certified F. Programmer 
+// Mr. Certified F. Programmer 
+// Mr. Certified F. Programmer Khagga 
+// PS C:\Users\bsit25f.0002\Desktop\OOP LAB\sessional\p3> 
