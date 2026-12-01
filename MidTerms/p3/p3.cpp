@@ -28,7 +28,7 @@ FullName &FullName::operator=(const FullName &rhs)
     if (this != &rhs)
     {
         setHonour(rhs.honour);
-        Name::operator=(rhs);
+        TitledName::operator=(rhs);
     }
     return *this;
 }
