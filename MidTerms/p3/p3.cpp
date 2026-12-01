@@ -23,15 +23,17 @@ FullName::~FullName()
 {
     delete[] honour;
 }
-FullName &FullName::operator=(const FullName &rhs)
-{
-    if (this != &rhs)
-    {
-        setHonour(rhs.honour);
-        TitledName::operator=(rhs);
-    }
-    return *this;
-}
+
+// Solved after submittion, just removing this function was needed.
+// FullName &FullName::operator=(const FullName &rhs)
+// {
+//     if (this != &rhs)
+//     {
+//         setHonour(rhs.honour);
+//         TitledName::operator=(rhs);
+//     }
+//     return *this;
+// }
 void FullName::setHonour(const char *_title)
 {
     char *newhonour = nullptr;
