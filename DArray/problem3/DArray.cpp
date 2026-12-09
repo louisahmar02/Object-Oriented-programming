@@ -1,18 +1,19 @@
 #include <iostream>
 using namespace std;
 #include "DArray.h"
-
-DArray::DArray(){
+template<typename T>
+DArray<T>::DArray(){
     cap = 0;
     a_size = 0;
     array = nullptr;
 }
+template<typename T>
 
-DArray::~DArray(){
+DArray<T>::~DArray(){
     delete[] array;
 }
-
-void DArray::push_back(int value){
+template<typename T>
+void DArray<T>::push_back(const T value){
 
     if (a_size == cap)
     {
@@ -34,16 +35,15 @@ void DArray::push_back(int value){
     a_size++;
 }
 
-
-ostream& operator<<(ostream& os, const DArray& rhs){
-    for (int i = 0; i < rhs.a_size; i++)
-    {
-        os << rhs.array[i] << " ";
-    }
+template<typename T>
+ostream& operator<<(ostream& os, const DArray<T>& rhs){
+    int temp_size = rhs.size();
+    for(int i{}; i < temp_size; ++i)
+    os << rhs[i];
     return os;
 }
-
-DArray& DArray::operator=(const DArray& rhs)
+template<typename T>
+DArray<T>& DArray<T>::operator=(const DArray<T>& rhs)
 {
     if (this != &rhs)
     {
@@ -68,15 +68,16 @@ DArray& DArray::operator=(const DArray& rhs)
 
     return *this;
 }
-int DArray::size(){
+template<typename T>
+const int DArray<T>::size() const{
     return a_size;
 }
-
-int DArray::capacity(){
+template<typename T>
+const int DArray<T>::capacity() const{
     return cap;
 }
-
-DArray::DArray(const DArray& rhs)
+template<typename T>
+DArray<T>::DArray(const DArray<T>& rhs)
 {
     a_size = rhs.a_size;
     cap = rhs.cap;
@@ -92,8 +93,8 @@ DArray::DArray(const DArray& rhs)
     }
 }
 
-
-bool DArray::operator==(const DArray& rhs) const
+template<typename T>
+bool DArray<T>::operator==(const DArray<T>& rhs) const
 {
     if (a_size != rhs.a_size){
         return false;
@@ -109,11 +110,12 @@ bool DArray::operator==(const DArray& rhs) const
 
     return true;
 }
-const int& DArray::operator[](int index) const
+template<typename T>
+const T& DArray<T>::operator[](int index) const
 {
     return array[index];
 }
-
-int &DArray::operator[](int index){
+template<typename T>
+T &DArray<T>::operator[](int index){
     return array[index];
 }

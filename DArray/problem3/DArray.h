@@ -1,34 +1,34 @@
 
 #ifndef DARRAY_H
 #define DARRAY_H
-
 #include <iostream>
 using namespace std;
-
+template <typename T>
 class DArray
 {
 private:
-    int* array{};
+    T* array{};
     int a_size{};
     int cap{};
 
 public:
     DArray();
     ~DArray();
-    void push_back(int);
-    DArray& operator = (const DArray& rhs);
-    friend ostream& operator<<(ostream& os, const DArray& rhs) ;
-    int size();
-    int capacity();
-    int& operator[](int index);
-    DArray(const DArray& rhs);
-    // Const subscript operator
-    const int& operator[](int index) const;
-    bool operator==(const DArray& rhs) const;
+    void push_back(const T);
+    DArray& operator = (const DArray<T>& rhs);
+
+    const int size() const;
+    const int capacity() const;
+    T& operator[](int index);
+    DArray(const DArray<T>& rhs);
+    const T& operator[](int index) const;
+    bool operator==(const DArray<T>& rhs) const;
 
 
 
 
 };
 
+template <typename T>   
+ostream& operator<<(ostream& os, const DArray<T>& rhs) ;
 #endif
