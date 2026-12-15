@@ -8,6 +8,7 @@ class Shuttle{
     int cap{};
     int Pcount{};
     public:
+    //new
     Shuttle();
     void set_id(String);
     void set_capacity(int);
