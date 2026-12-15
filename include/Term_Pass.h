@@ -3,13 +3,14 @@
 #include <iostream>
 #include "Pass.h"
 #include "Darray templates/String.h" 
+#include "Darray templates/date.h" 
 using namespace std;
 class Term_Pass: public Pass{
-    String exp_Date{};
+    Date exp_Date{};
     public:
     Term_Pass();
-    void set_Date(String);
-    bool if_eligible();
+    void set_Date(Date);
+    bool elligible() override;
 };
 
 #endif

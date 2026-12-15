@@ -11,7 +11,7 @@ class Prepaid_Pass: public Pass{
     void set_balance(double);
     void set_cost(double);
     void record_ride();
-    bool if_eligible();
+    bool elligible() override;
 
 };
 

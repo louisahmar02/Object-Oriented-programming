@@ -12,7 +12,7 @@ class Shuttle{
     void set_id(String);
     void set_capacity(int);
     void set_count(int);
-    bool if_space();
+    bool is_open_seat();
 
 };
 
