@@ -1,9 +1,10 @@
 #ifndef TERM_PASS_H
 #define TERM_PASS_H
 #include <iostream>
-#include "../../OOP LAB/String/String.h" 
+#include "Pass.h"
+#include "String/String.h" 
 using namespace std;
-class Term_Pass {
+class Term_Pass: public Pass{
     String exp_Date{};
     public:
     void set_Date(String);

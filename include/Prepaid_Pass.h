@@ -1,8 +1,9 @@
 #ifndef PREPAID_PASS_H
 #define PREPAID_PASS_H
 #include <iostream>
+#include "Pass.h"
 using namespace std;
-class Prepaid_Pass{
+class Prepaid_Pass: public Pass{
     double balance{};
     double cost{};
     public:

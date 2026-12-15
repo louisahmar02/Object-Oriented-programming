@@ -1,7 +1,7 @@
 #ifndef Shuttle_H
 #define Shuttle_H
 #include <iostream>
-#include "../../OOP LAB/String/String.h"
+#include "String/String.h"
 using namespace std;
 class Shuttle{
     String id{};

@@ -1,13 +1,14 @@
-#ifndef PREPAID_PASS_H
-#define PREPAID_PASS_H
+#ifndef CENTRAL_COORDINATOR_H
+#define CENTRAL_COORDINATOR_H
 #include <iostream>
 #include "Shuttle.h"
-#include "../../OOP LAB/Darray templates/problem3/Darray.h"
+#include "Darray templates/problem3/Darray.h"
 using namespace std;
 template <typename T>
-class Coordinator{
+class Coordinator: public Shuttle{
     DArray<shuttle *> fleet{};
     public:
+    void add_shuttle(int);
     int available_count();
 
 };
