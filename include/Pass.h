@@ -2,13 +2,15 @@
 #define PASS_H
 #include <iostream>
 #include "Darray templates/String.h"
-#include"Shuttle.h"
-class Pass{
-    protected:
+#include "Shuttle.h"
+class Pass
+{
+protected:
     String Id{};
     bool Active{};
     String SName{};
-    public:
+
+public:
     Pass();
     virtual bool is_valid() = 0;
     virtual void record_ride() = 0;
@@ -18,9 +20,6 @@ class Pass{
     void set_name(String);
     String get_Id();
     bool get_active();
-
-
-
 };
 
 #endif

@@ -13,7 +13,7 @@ class Shuttle{
     void set_capacity(int);
     void set_count(int);
     void add_passenger();
-    bool is_open_seat(Shuttle);
+    bool is_open_seat();
     int get_cap();
     int get_Pcount();
 

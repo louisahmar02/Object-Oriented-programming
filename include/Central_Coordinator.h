@@ -9,9 +9,9 @@ class Coordinator{
     DArray<Shuttle *> fleet{};
     public:
     Coordinator();
-    void add_shuttle(const Shuttle*);
+    void add_shuttle(Shuttle*);
     int get_shuttle_count() const;
-    bool boarding_req(const Shuttle*,const Pass&);
+    bool boarding_req(Shuttle*, Pass&);
 
 };
 
