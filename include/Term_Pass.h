@@ -2,7 +2,6 @@
 #define TERM_PASS_H
 #include <iostream>
 #include "Pass.h"
-#include "Darray templates/String.h" 
 #include "Darray templates/date.h" 
 using namespace std;
 class Term_Pass: public Pass{
@@ -10,7 +9,9 @@ class Term_Pass: public Pass{
     public:
     Term_Pass();
     void set_Date(Date);
-    bool elligible() override;
+    bool is_valid() override;
+    Date get_Date();
+    void record_ride() override;
 };
 
 #endif
