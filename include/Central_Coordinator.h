@@ -7,7 +7,8 @@ using namespace std;
 template <typename T>
 class Coordinator{
     DArray<shuttle *> fleet{};
-
+    public:
+    int available_count();
 
 };
 

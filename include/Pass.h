@@ -7,7 +7,10 @@ class Pass{
     bool Active{};
     String SName{};
     public:
-    bool Can_Board();
+    bool Can_Board();\
+    void set_id(String);
+    void set_action(bool);
+    void set_name(String);
 
 
 };
