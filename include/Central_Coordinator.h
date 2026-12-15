@@ -2,13 +2,13 @@
 #define CENTRAL_COORDINATOR_H
 #include <iostream>
 #include "Shuttle.h"
-#include "Darray templates/problem3/Darray.h"
+#include "Darray templates/Darray.h"
 using namespace std;
-template <typename T>
-class Coordinator: public Shuttle{
-    DArray<shuttle *> fleet{};
+class Coordinator{
+    DArray<Shuttle *> fleet{};
     public:
-    void add_shuttle(int);
+    Coordinator();
+    void add_shuttle(Shuttle);
     int available_count();
 
 };

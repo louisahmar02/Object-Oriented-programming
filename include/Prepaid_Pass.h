@@ -7,8 +7,9 @@ class Prepaid_Pass: public Pass{
     double balance{};
     double cost{};
     public:
-    void set_balance(int);
-    void set_cost(int);
+    Prepaid_Pass();
+    void set_balance(double);
+    void set_cost(double);
     void record_ride();
     bool if_eligible();
 
