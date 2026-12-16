@@ -13,7 +13,7 @@ protected:
 public:
     Pass();
     virtual bool is_valid() = 0;
-    virtual void record_ride() = 0;
+    virtual void record_ride(Shuttle) = 0;
     bool can_board();
     void set_id(String);
     void set_active(bool);

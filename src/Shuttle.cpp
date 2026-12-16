@@ -19,6 +19,7 @@
     }
 
     void Shuttle::add_passenger(){
+        if(cap < pcount)
         Pcount = Pcount + 1;
 
     }

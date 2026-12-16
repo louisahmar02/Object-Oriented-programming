@@ -9,6 +9,7 @@ class Prepaid_Pass: public Pass{
     public:
     Prepaid_Pass();
     void set_balance(double);
+    void topup(double);
     void set_cost(double);
     void record_ride();
     bool is_valid() override;

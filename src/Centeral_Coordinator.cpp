@@ -11,11 +11,14 @@ Coordinator::Coordinator(){}
 
     }
 
-    bool Coordinator::boarding_req(Shuttle* sobj, Pass& pobj){
+    bool Coordinator::boarding_req(Shuttle& sobj, Pass& pobj){
         if(!sobj->is_open_seat()){
             return false;
         }
         if(!pobj.is_valid()){
+            return false;
+        }
+        if(!sobj.add_passenger()){
             return false;
         }
         sobj->add_passenger();

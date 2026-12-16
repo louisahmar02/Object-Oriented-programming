@@ -10,6 +10,8 @@ class Shuttle{
     public:
     //new
     Shuttle();
+    Shuttle(String _id, int capacity);
+    const String& get_Id();
     void set_id(String);
     void set_capacity(int);
     void set_count(int);
