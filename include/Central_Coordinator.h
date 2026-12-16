@@ -10,7 +10,7 @@ class Coordinator{
     public:
 
     Coordinator();
-    void add_shuttle(Shuttle*);
+    void add_shuttle(Shuttle&);
     int get_shuttle_count() ;
     bool boarding_req(Shuttle&, Pass&);
 

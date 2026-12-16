@@ -1,8 +1,8 @@
 #include <iostream>
 #include "../include/Central_Coordinator.h"
 Coordinator::Coordinator(){}
-    void Coordinator::add_shuttle(Shuttle* obj){
-        fleet.push_back(obj);
+    void Coordinator::add_shuttle(Shuttle& obj){
+        fleet.push_back(&obj);
 
     }
 
@@ -12,7 +12,7 @@ Coordinator::Coordinator(){}
     }
 
     bool Coordinator::boarding_req(Shuttle& sobj, Pass& pobj){
-        if(!sobj->is_open_seat()){
+        if(!sobj.is_open_seat()){
             return false;
         }
         if(!pobj.is_valid()){
@@ -21,8 +21,8 @@ Coordinator::Coordinator(){}
         if(!sobj.add_passenger()){
             return false;
         }
-        sobj->add_passenger();
-        pobj.record_ride();
+        // sobj.add_passenger();
+        pobj.record_ride(sobj);
 
 
     }

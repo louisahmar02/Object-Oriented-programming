@@ -15,7 +15,7 @@ class Shuttle{
     void set_id(String);
     void set_capacity(int);
     void set_count(int);
-    void add_passenger();
+    bool add_passenger();
     bool is_open_seat();
     int get_cap();
     int get_Pcount();
