@@ -8,7 +8,8 @@ class Employee{
     String id{};
     public:
     virtual double calculate_salary();
-    virtual void display();
+    virtual void display() = 0;
+    void Display();
     Employee(String, String);
 };
 
