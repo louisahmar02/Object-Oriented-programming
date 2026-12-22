@@ -31,5 +31,5 @@ int main()
 // Salary: 15000.3
 // Name: Sheikh
 // ID: 25F-38
-// Category: Commission_based Employee 
+// Category: Full Time Employee 
 // Salary: 23900
