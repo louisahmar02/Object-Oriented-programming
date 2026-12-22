@@ -2,7 +2,8 @@
 #include "Part_time_Employee.h"
 using namespace std;
 
-    double Part_time:: calculate_salary(){
+    void Part_time::calculate_salary(){
+        salary = hours * payment_rate;
 
     }
 
@@ -10,8 +11,7 @@ using namespace std;
 
     }
 
-    Part_time::Part_time(double _salary, float _rate, float _hours){
-        salary = _salary;
+    Part_time::Part_time(float _rate, float _hours){
         payment_rate = _rate;
         hours = _hours;
     }

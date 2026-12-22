@@ -7,7 +7,7 @@ class Full_time: public Employee{
     double fixed_salary{};
 
     public:
-    double calculate_salary() override;
+    void calculate_salary() override;
     void display() override;
     Full_time(double);
     Full_time();

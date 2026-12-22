@@ -7,10 +7,11 @@ class Employee{
     String name{};
     String id{};
     public:
-    virtual double calculate_salary();
-    virtual void display() = 0;
+    virtual void calculate_salary();
+    virtual void display();
     void Display();
     Employee(String, String);
+    Employee();
 };
 
 #endif

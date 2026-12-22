@@ -9,9 +9,9 @@ class Part_time: public Employee{
     float hours{};
 
     public:
-    double calculate_salary() override;
+    void calculate_salary() override;
     void display() override;
-    Part_time(double, float, float);
+    Part_time(float, float);
     Part_time();
 };
 

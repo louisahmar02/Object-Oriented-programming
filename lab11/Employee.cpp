@@ -2,7 +2,7 @@
 #include "Employee.h"
 using namespace std;
 
-    double Employee::calculate_salary(){}
+    void Employee::calculate_salary(){}
 
     void Employee::Display(){
         cout <<"Name: " << name << endl <<
