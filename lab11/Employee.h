@@ -9,7 +9,6 @@ class Employee{
     public:
     virtual void calculate_salary();
     virtual void display();
-    void Display();
     Employee(String, String);
     virtual ~Employee() = 0;
 };

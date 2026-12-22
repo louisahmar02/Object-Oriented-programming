@@ -3,6 +3,7 @@
 using namespace std;
     void Full_time::calculate_salary() {}
     void Full_time::display(){
+        Employee::display();
         cout << "Category: Full Time Employee \nSalary: " 
         << fixed_salary << endl; 
     }

@@ -8,6 +8,7 @@ using namespace std;
     }
 
     void Part_time::display(){
+        Employee::display();
         cout << "Category: Part Time Employee \nSalary: " << salary << endl; 
     }
 
