@@ -1,7 +1,9 @@
 #include<iostream>
 #include "Full-time_Employee.h"
 using namespace std;
-    void Full_time::calculate_salary() {}
+    double Full_time::calculate_salary() {
+        return fixed_salary;
+    }
     void Full_time::display(){
         Employee::display();
         cout << "Category: Full Time Employee \nSalary: " 

@@ -9,7 +9,7 @@ class Commission_based: public Employee{
     double total_sales{};
 
     public:
-    void calculate_salary() override;
+    double calculate_salary() override;
     void display() override;
     Commission_based(String, String,double, double);
     

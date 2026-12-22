@@ -12,24 +12,27 @@ int main()
         new Commission_based("Sheikh", "25F-38", 5000, 189000)
     };
 
+    double total_payroll = 0;
     for (Employee* employee : employees) {
-        employee->calculate_salary();
+        total_payroll = total_payroll + employee->calculate_salary();
         employee->display();
         delete employee;
     }
+    cout << "Total Payroll: " << total_payroll << endl;
 
     return 0;
 }
 // Output:
-// Name: Ahmar
-// ID: 25F-02
-// Category: Part Time Employee 
-// Salary: 154.2
 // Name: Ali
 // ID: 25F-19
-// Category: Full Time Employee 
+// Category: Full Time Employee
 // Salary: 15000.3
+// Name: Ahmar
+// ID: 25F-02
+// Category: Part Time Employee
+// Salary: 154.2
 // Name: Sheikh
 // ID: 25F-38
-// Category: Full Time Employee 
+// Category: Commission Based Employee
 // Salary: 23900
+// Total Payroll: 39054.5

@@ -2,8 +2,9 @@
 #include "Commission-based_Employee.h"
 using namespace std;
 
-void Commission_based::calculate_salary(){
+double Commission_based::calculate_salary(){
     salary = base_salary + (total_sales*0.1);
+    return salary;
 }
     void Commission_based::display(){
         Employee::display();

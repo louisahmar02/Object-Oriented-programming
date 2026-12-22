@@ -2,8 +2,9 @@
 #include "Part_time_Employee.h"
 using namespace std;
 
-    void Part_time::calculate_salary(){
+    double Part_time::calculate_salary(){
         salary = hours * payment_rate;
+        return salary;
 
     }
 

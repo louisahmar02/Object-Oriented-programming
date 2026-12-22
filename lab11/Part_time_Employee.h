@@ -9,7 +9,7 @@ class Part_time: public Employee{
     float hours{};
 
     public:
-    void calculate_salary() override;
+    double calculate_salary() override;
     void display() override;
     Part_time(String, String,float, float);
 };
