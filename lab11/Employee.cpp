@@ -18,5 +18,5 @@ using namespace std;
     Employee::~Employee(){
 }
 
-// void Employee::display(){
-// }
+void Employee::display(){
+}

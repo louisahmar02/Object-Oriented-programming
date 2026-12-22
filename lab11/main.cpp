@@ -19,3 +19,18 @@ int main(){
 return 0;
 
 }
+
+
+Output:
+Name: Ahmar
+ID: 25F-02
+Category: Part Time Employee 
+Salary: 154.2
+Name: Ali
+ID: 25F-19
+Category: Full Time Employee 
+Salary: 15000.3
+Name: Sheikh
+ID: 25F-38
+Category: Full Time Employee 
+Salary: 23900
