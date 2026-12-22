@@ -32,5 +32,5 @@ return 0;
 // Salary: 15000.3
 // Name: Sheikh
 // ID: 25F-38
-// Category: Full Time Employee 
+// Category: Commission Based Employee 
 // Salary: 23900
