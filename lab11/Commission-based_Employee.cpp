@@ -11,12 +11,9 @@ void Commission_based::calculate_salary(){
 
 
     }
-    Commission_based::Commission_based(double base, double sales){
+    Commission_based::Commission_based(String _name, String _id ,double base, double sales):Employee(_name, _id){
         base_salary = base;
         total_sales = sales;
 
     }
 
-    Commission_based::Commission_based(){
-
-    }

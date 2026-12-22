@@ -11,8 +11,7 @@ class Commission_based: public Employee{
     public:
     void calculate_salary() override;
     void display() override;
-    Commission_based(double, double);
-    Commission_based();
+    Commission_based(String, String,double, double);
     
 };
 

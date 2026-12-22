@@ -8,12 +8,11 @@ using namespace std;
     }
 
     void Part_time::display(){
-
+        cout << "Category: Part Time Employee \nSalary: " << salary << endl; 
     }
 
-    Part_time::Part_time(float _rate, float _hours){
+    Part_time::Part_time(String _name, String _id ,float _rate, float _hours):Employee(_name, _id){
         payment_rate = _rate;
         hours = _hours;
     }
 
-    Part_time::Part_time(){}

@@ -9,8 +9,7 @@ class Full_time: public Employee{
     public:
     void calculate_salary() override;
     void display() override;
-    Full_time(double);
-    Full_time();
+    Full_time(String, String,double);
 };
 
 #endif

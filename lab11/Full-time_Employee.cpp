@@ -6,8 +6,7 @@ using namespace std;
         cout << "Category: Full Time Employee \nSalary: " 
         << fixed_salary << endl; 
     }
-    Full_time::Full_time(double _salary){
+    Full_time::Full_time(String _name, String _id ,double _salary):Employee(_name, _id){
         fixed_salary = _salary;
     }
 
-    Full_time::Full_time(){}

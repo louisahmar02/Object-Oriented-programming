@@ -11,7 +11,7 @@ class Employee{
     virtual void display();
     void Display();
     Employee(String, String);
-    Employee();
+    virtual ~Employee() = 0;
 };
 
 #endif

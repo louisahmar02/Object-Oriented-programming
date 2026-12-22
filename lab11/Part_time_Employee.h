@@ -11,8 +11,7 @@ class Part_time: public Employee{
     public:
     void calculate_salary() override;
     void display() override;
-    Part_time(float, float);
-    Part_time();
+    Part_time(String, String,float, float);
 };
 
 #endif
