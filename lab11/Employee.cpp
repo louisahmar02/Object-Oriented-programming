@@ -15,3 +15,8 @@ using namespace std;
         name = _name;
         id = _id;
     }
+    Employee::~Employee(){
+}
+
+// void Employee::display(){
+// }

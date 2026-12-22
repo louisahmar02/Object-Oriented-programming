@@ -12,9 +12,9 @@ int main(){
     p1.calculate_salary();
     p3.calculate_salary();
 
-    p1.display();
-    p2.display();
-    p3.display();
+    p1.Display();
+    p2.Display();
+    p3.Display();
     
 return 0;
 
